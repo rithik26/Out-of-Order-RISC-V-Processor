@@ -1,0 +1,8 @@
+top_tb:
+  compile_first:
+    - pkg/types.sv
+    - cache/cachetypes.sv
+
+queue_tb: 
+  source_dirs: 
+    - fetch/

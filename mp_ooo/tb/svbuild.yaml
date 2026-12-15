@@ -1,0 +1,10 @@
+top_tb:
+  tb_top: top_tb/top_tb.sv
+  source_dirs:
+    - top_tb/
+    - common/
+
+queue_tb: 
+  tb_top: queue_tb/queue_tb.sv
+  source_dirs: 
+    - queue_tb/
